@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Cookie Clicker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        
+        <header>
+            <h1>Cookie Clicker</h1>
+            <p>Cookies: <span id="cookie-count">0</span></p>
+        </header>
+
+        <section class="main-clicker">
+            <button id="cookie-button" aria-label="Click to get a cookie">
+                🍪
+            </button>
+        </section>
+
+        <section class="store">
+            <h2>Upgrades</h2>
+            <button id="upgrade-grandma" class="upgrade-button" disabled>
+                Buy Grandma (Cost: 10)
+            </button>
+            <p>Grandmas Owned: <span id="grandma-count">0</span></p>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
